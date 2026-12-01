@@ -9241,5 +9241,18 @@
     "start_date_local": "2026-11-27T11:49:57Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-11-30",
+    "distance": 4936.8,
+    "elevation_gain": 75.0,
+    "id": "21181966948",
+    "moving_time": 1445.0,
+    "name": "nyc hangover",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-11-30T16:35:21Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
