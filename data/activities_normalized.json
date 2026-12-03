@@ -9267,5 +9267,18 @@
     "start_date_local": "2026-12-01T15:00:17Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-02",
+    "distance": 914.4,
+    "elevation_gain": 0.0,
+    "id": "21204850429",
+    "moving_time": 1447.0,
+    "name": "B\u00e9la Fleck tonight",
+    "raw_activity_type": "Swim",
+    "raw_type": "Swim",
+    "start_date_local": "2026-12-02T12:33:35Z",
+    "type": "Swim",
+    "year": 2026
   }
 ]
