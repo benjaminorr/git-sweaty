@@ -6434,6 +6434,15 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21219267169",
       "year": 2026
+    },
+    {
+      "date": "2026-12-05",
+      "hour": 18,
+      "name": "I wrote code by hand today",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21243498014",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -11742,6 +11751,15 @@
           "distance": 6577.8,
           "elevation_gain": 21.0,
           "moving_time": 1638.0
+        },
+        "2026-12-05": {
+          "activity_ids": [
+            "21243498014"
+          ],
+          "count": 1,
+          "distance": 7531.6,
+          "elevation_gain": 121.0,
+          "moving_time": 2147.0
         }
       },
       "Swim": {
@@ -12857,7 +12875,7 @@
       }
     }
   },
-  "generated_at": "2026-12-05T22:03:55.995909+00:00",
+  "generated_at": "2026-12-06T22:09:12.764509+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/112678513",
   "repo": "benjaminorr/git-sweaty",
