@@ -9306,5 +9306,18 @@
     "start_date_local": "2026-12-05T18:04:17Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-06",
+    "distance": 10690.3,
+    "elevation_gain": 45.0,
+    "id": "21255342104",
+    "moving_time": 4074.0,
+    "name": "Track social hour w Yanze",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-06T16:38:44Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
