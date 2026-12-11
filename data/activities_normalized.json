@@ -9345,5 +9345,18 @@
     "start_date_local": "2026-12-09T12:34:44Z",
     "type": "Swim",
     "year": 2026
+  },
+  {
+    "date": "2026-12-10",
+    "distance": 5079.4,
+    "elevation_gain": 74.0,
+    "id": "21298472923",
+    "moving_time": 1436.0,
+    "name": "I will have the usual",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-10T10:19:36Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
