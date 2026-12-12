@@ -6479,6 +6479,15 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21298472923",
       "year": 2026
+    },
+    {
+      "date": "2026-12-11",
+      "hour": 11,
+      "name": "Today I am fueled by rage",
+      "subtype": "Swim",
+      "type": "Swim",
+      "url": "https://www.strava.com/activities/21310768759",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -12824,6 +12833,15 @@
           "distance": 914.4,
           "elevation_gain": 0.0,
           "moving_time": 1500.0
+        },
+        "2026-12-11": {
+          "activity_ids": [
+            "21310768759"
+          ],
+          "count": 1,
+          "distance": 2286.0,
+          "elevation_gain": 0.0,
+          "moving_time": 3852.0
         }
       },
       "Walk": {
@@ -12947,7 +12965,7 @@
       }
     }
   },
-  "generated_at": "2026-12-11T07:22:20.277916+00:00",
+  "generated_at": "2026-12-12T07:18:19.865820+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/112678513",
   "repo": "benjaminorr/git-sweaty",
