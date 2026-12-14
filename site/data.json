@@ -6488,6 +6488,15 @@
       "type": "Swim",
       "url": "https://www.strava.com/activities/21310768759",
       "year": 2026
+    },
+    {
+      "date": "2026-12-13",
+      "hour": 17,
+      "name": "Fun Saturday (tired Sunday)",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21337238753",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -11832,6 +11841,15 @@
           "distance": 5079.4,
           "elevation_gain": 74.0,
           "moving_time": 1436.0
+        },
+        "2026-12-13": {
+          "activity_ids": [
+            "21337238753"
+          ],
+          "count": 1,
+          "distance": 4920.0,
+          "elevation_gain": 14.0,
+          "moving_time": 1516.0
         }
       },
       "Swim": {
@@ -12965,7 +12983,7 @@
       }
     }
   },
-  "generated_at": "2026-12-13T05:45:24.719835+00:00",
+  "generated_at": "2026-12-14T05:22:08.717655+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/112678513",
   "repo": "benjaminorr/git-sweaty",
