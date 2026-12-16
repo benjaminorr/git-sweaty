@@ -9384,5 +9384,18 @@
     "start_date_local": "2026-12-13T17:50:49Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-15",
+    "distance": 5537.5,
+    "elevation_gain": 20.0,
+    "id": "21359337283",
+    "moving_time": 1441.0,
+    "name": "I didn't do my chores",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-15T16:20:57Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
