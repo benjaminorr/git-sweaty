@@ -9410,5 +9410,18 @@
     "start_date_local": "2026-12-17T06:26:56Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-19",
+    "distance": 11001.3,
+    "elevation_gain": 58.0,
+    "id": "21401499783",
+    "moving_time": 3094.0,
+    "name": "Six kitties",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-19T06:41:08Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
