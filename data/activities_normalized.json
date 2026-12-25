@@ -9462,5 +9462,31 @@
     "start_date_local": "2026-12-23T13:38:12Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-24",
+    "distance": 9726.2,
+    "elevation_gain": 132.0,
+    "id": "21458505941",
+    "moving_time": 2826.0,
+    "name": "cold shoulder",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-24T12:49:36Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-25",
+    "distance": 8457.8,
+    "elevation_gain": 69.0,
+    "id": "21465663760",
+    "moving_time": 2451.0,
+    "name": "grimace birthday 3",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-25T09:45:32Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
