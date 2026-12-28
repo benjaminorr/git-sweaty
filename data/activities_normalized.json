@@ -9488,5 +9488,18 @@
     "start_date_local": "2026-12-25T09:45:32Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-28",
+    "distance": 3741.1,
+    "elevation_gain": 24.0,
+    "id": "21498850707",
+    "moving_time": 1046.0,
+    "name": "Got too wet and chickened out",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-28T10:50:28Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
