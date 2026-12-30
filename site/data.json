@@ -6578,6 +6578,24 @@
       "type": "Run",
       "url": "https://www.strava.com/activities/21498850707",
       "year": 2026
+    },
+    {
+      "date": "2026-12-29",
+      "hour": 19,
+      "name": "Putting it off",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21516580251",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-30",
+      "hour": 7,
+      "name": "Morning chat w Yanze",
+      "subtype": "Run",
+      "type": "Run",
+      "url": "https://www.strava.com/activities/21522115357",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -12012,6 +12030,24 @@
           "distance": 3741.1,
           "elevation_gain": 24.0,
           "moving_time": 1046.0
+        },
+        "2026-12-29": {
+          "activity_ids": [
+            "21516580251"
+          ],
+          "count": 1,
+          "distance": 5509.9,
+          "elevation_gain": 19.0,
+          "moving_time": 1399.0
+        },
+        "2026-12-30": {
+          "activity_ids": [
+            "21522115357"
+          ],
+          "count": 1,
+          "distance": 9732.3,
+          "elevation_gain": 23.0,
+          "moving_time": 3740.0
         }
       },
       "Swim": {
@@ -13145,7 +13181,7 @@
       }
     }
   },
-  "generated_at": "2026-12-29T21:39:15.475403+00:00",
+  "generated_at": "2026-12-30T23:46:28.915823+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/112678513",
   "repo": "benjaminorr/git-sweaty",
